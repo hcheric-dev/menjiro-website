@@ -158,9 +158,8 @@ footer img { height: 90px; width: auto; display: block; }
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant","name":"Menjiro Ramen","url":"https://menjiroramen.ca/","image":"https://menjiroramen.ca/images/tonkotsu-ramen.jpg","telephone":"+1-780-250-5476","servesCuisine":["Ramen","Japanese"],"priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"2920 Calgary Trail NW #109","addressLocality":"Edmonton","addressRegion":"AB","addressCountry":"CA"},
 "openingHoursSpecification":[
-{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday","Sunday"],"opens":"12:00","closes":"20:00"},
-{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"12:00","closes":"21:00"},
-{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"12:00","closes":"22:00"}],
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday","Thursday","Sunday"],"opens":"12:00","closes":"20:00"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"12:00","closes":"21:00"}],
 "sameAs":["https://www.instagram.com/menjiroramen/"],"hasMenu":"https://menjiroramen.ca/#menu"}
 </script>
 </head>
@@ -275,9 +274,9 @@ footer img { height: 90px; width: auto; display: block; }
             <tr data-d="1"><td>Monday</td><td>12 – 8 PM</td></tr>
             <tr data-d="2" class="closed"><td>Tuesday</td><td>Closed</td></tr>
             <tr data-d="3"><td>Wednesday</td><td>12 – 8 PM</td></tr>
-            <tr data-d="4"><td>Thursday</td><td>12 – 9 PM</td></tr>
-            <tr data-d="5"><td>Friday</td><td>12 – 10 PM</td></tr>
-            <tr data-d="6"><td>Saturday</td><td>12 – 10 PM</td></tr>
+            <tr data-d="4"><td>Thursday</td><td>12 – 8 PM</td></tr>
+            <tr data-d="5"><td>Friday</td><td>12 – 9 PM</td></tr>
+            <tr data-d="6"><td>Saturday</td><td>12 – 9 PM</td></tr>
             <tr data-d="0"><td>Sunday</td><td>12 – 8 PM</td></tr>
           </tbody>
         </table>
@@ -373,7 +372,7 @@ document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click
 render("all");
 
 // Open / closed, in Edmonton time
-const HOURS = { 0: [12, 20], 1: [12, 20], 2: null, 3: [12, 20], 4: [12, 21], 5: [12, 22], 6: [12, 22] };
+const HOURS = { 0: [12, 20], 1: [12, 20], 2: null, 3: [12, 20], 4: [12, 20], 5: [12, 21], 6: [12, 21] };
 const DAYNAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 const fmt = h => (h > 12 ? h - 12 : h) + (h >= 12 ? " PM" : " AM");
 try {
